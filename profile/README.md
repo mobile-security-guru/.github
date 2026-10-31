@@ -1,6 +1,6 @@
 ## Mobile Security Guru
 
-Privacy by design for the phones people own, and for the decisions made on them.
+Privacy by design for the phones people own, and for the decisions made on them. Built in public.
 
 Everything here runs on one rule: give the control what it needs to act, and do not give the vendor enough to reconstruct the person.
 
@@ -10,4 +10,6 @@ Everything here runs on one rule: give the control what it needs to act, and do 
 
 Mobile Trust Boundary is patent pending. Partners license it as a product.
 
-[mobilesecurityguru.com](https://mobilesecurityguru.com) · [The five-question check](https://buildinhouse.com/privacy-by-design)
+**Follow the build:** [mobilesecurity.guru](https://mobilesecurity.guru)
+**Read the research:** The Friday Brief at [mobilesecurityguru.com](https://mobilesecurityguru.com)
+**Bring it in house:** [buildinhouse.com](https://buildinhouse.com)
