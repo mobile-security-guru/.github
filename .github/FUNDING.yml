@@ -1,0 +1,7 @@
+# Org default. Applies to every public repo in mobile-security-guru that
+# has no FUNDING.yml of its own (rule-cards, gap-lane, lde-mobile,
+# hurricane-proof-compliance). hyperagent keeps its own file.
+#
+# Handle is hyphenated: mobile-security-guru. The unhyphenated spelling
+# (mobilesecurityguru) 404s the sponsor button. See Linear MOB-617 / MOB-618.
+github: [mobile-security-guru]
